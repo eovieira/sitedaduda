@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site da Minha Melhor Amiga</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #eed8ee, #fdc8f8);
+      text-align: center;
+      color: #333;
+    }
+    header {
+      background: rgba(255,255,255,0.9);
+      padding: 20px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #e185d2;
+    }
+    .container {
+      padding: 30px;
+    }
+    .mensagem, .sessao {
+      background: #fff;
+      border-radius: 15px;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 800px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    .galeria {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .galeria img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+    .galeria img:hover {
+      transform: scale(1.1);
+    }
+
+    /* Linha do tempo */
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .timeline-item {
+      background: #ffe6f0;
+      border-left: 5px solid #c035ab;
+      padding: 10px 15px;
+      text-align: left;
+      border-radius: 8px;
+    }
+
+    /* Cartas virtuais */
+    .carta {
+      background: #fefefe;
+      border: 2px solid #f775db;
+      border-radius: 10px;
+      padding: 15px;
+      max-width: 300px;
+      margin: 10px auto;
+      cursor: pointer;
+      transition: all 0.3s;
+      overflow: hidden;
+      height: 60px;
+    }
+    .carta h3 {
+      margin: 0;
+      color: #fc90fe;
+    }
+    .carta p {
+      margin-top: 10px;
+      display: none;
+    }
+    .carta.ativa {
+      height: auto;
+      background: #fff0f6;
+    }
+    .carta.ativa p {
+      display: block;
+    }
+
+    /* Curiosidades */
+    ul.curiosidades {
+      list-style: none;
+      padding: 0;
+      text-align: left;
+      max-width: 400px;
+      margin: auto;
+    }
+    ul.curiosidades li {
+      padding: 8px;
+      margin: 5px 0;
+      background: #ffeef6;
+      border-radius: 8px;
+    }
+
+    footer {
+      margin-top: 30px;
+      padding: 15px;
+      background-color: rgba(255,255,255,0.8);
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>💖 Para Vitória 💖</h1>
+  </header>
+
+  <div class="container">
+    <!-- Mensagem inicial -->
+    <div class="mensagem">
+      <h2>oii minha linda!</h2>
+      <p> Esse site é para te mostrar que nossa amizade é recente, mas a sensação é de que nos conhecemos desde sempre💕</p>
+    </div>
+
+    <!-- Galeria -->
+    <div class="sessao">
+      <h2>📸 Nossa Galeria</h2>
+      <div class="galeria">
+        <img src="WhatsApp Image 2025-10-03 at 22.42.57 (1).jpeg" alt="Foto 1">
+        <img src="WhatsApp Image 2025-10-03 at 22.42.57 (2).jpeg" alt="Foto 2">
+        <img src="WhatsApp Image 2025-10-03 at 22.42.57.jpeg" alt="Foto 3">
+       ❤️ <img src="WhatsApp Image 2025-10-03 at 22.42.58 (2).jpeg" alt="Foto 4">
+        <img src="WhatsApp Image 2025-10-03 at 22.42.58.jpeg" alt="Foto 5">
+        <img src="WhatsApp Image 2025-10-03 at 22.42.58 (3).jpeg" alt="Foto 6">
+      </div>
+    </div>
+
+    <!-- Linha do tempo -->
+    <div class="sessao">
+      <h2>⏳ Nossa História</h2>
+      <div class="timeline">
+        <div class="timeline-item"><strong>25/03/2025:</strong> O dia que viramos amigas ✨</div>
+        <div class="timeline-item"> Quando matamos nossa primeira aula no shopping  😐</div>
+        <div class="timeline-item"> Quando choramos de tanto rir 😂</div>
+        <div class="timeline-item"> Quando a gente fica estourando florzinha uma na outra 🌸</div>
+        <div class="timeline-item"> Todas as noites que jogavamos 99 noites 💫</div>
+      </div>
+    </div>
+
+    <!-- Cartas -->
+    <div class="sessao">
+      <h2>💌 Cartas Virtuais</h2>
+      <div class="carta" onclick="abrirCarta(this)">
+        <h3>Carta 1</h3>
+        <p>Poder compartilhar as risadas com você é a melhor parte do meu dia </p>
+      </div>
+      <div class="carta" onclick="abrirCarta(this)">
+        <h3>Carta 2</h3>
+        <p>Você é uma pessoa encantadora que trás alegria por onde passa </p>
+      </div>
+      <div class="carta" onclick="abrirCarta(this)">
+        <h3>Carta 3</h3>
+        <p>Saiba que sempre vou estar aqui por você</p>
+      </div>
+    </div>
+
+  <footer>
+    <p>com carinho, Duda! ❤️</p>
+  </footer>
+
+  <script>
+    function abrirCarta(carta) {
+      carta.classList.toggle('ativa');
+    }
+  </script>
+</body>
+</html>
